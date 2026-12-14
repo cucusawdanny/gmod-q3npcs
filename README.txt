@@ -9,6 +9,7 @@ Quake III Arena bots, weapons, items, jump pads, teleporters and Capture the Fla
 The AI and game rules are a Lua port of that source code: cucusawdanny translated it from C to
 Lua and changed it to run in Garry's Mod, November-December 2026.
 
+Steam Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=3856019523
 Source:         https://github.com/cucusawdanny/gmod-q3npcs
 
 This repository holds code only. It contains no id Software game data: you build the models,
