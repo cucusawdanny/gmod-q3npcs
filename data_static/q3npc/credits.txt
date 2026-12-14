@@ -1,0 +1,31 @@
+CREDITS
+=======
+
+Quake III Arena source code
+  Copyright (C) 1999-2005 id Software, Inc. Licensed under the GNU General Public License,
+  version 2 or (at your option) any later version.
+  https://github.com/id-Software/Quake-III-Arena
+  The bot AI, bot library behaviour (characters, chat, route planning), player movement, weapon,
+  combat, item and CTF rules, and the client effects, shader stages, player rendering, HUD and menus
+  in this addon are Lua ports of that source (game/, cgame/, botlib/, renderer/, q3_ui/), and are
+  therefore derived works of it. The file headers name the original source files.
+
+  Modifications: cucusawdanny translated this code from C to Lua and changed it to run in
+  Garry's Mod, November-December 2026.
+
+Quake III Arena game data
+  Models, textures, sounds, bot files, bot chat and all other game data are (C) id Software /
+  ZeniMax Media. They are NOT covered by the GPL and this project grants no rights to them.
+  The source repository contains none of it: the tools in tools/ convert it from a copy of
+  Quake III Arena. The packaged addon includes converted game data, which remains the property
+  of its owners.
+
+Garry's Mod
+  Facepunch Studios. This addon runs on Garry's Mod and uses its Lua API.
+
+Garry's Mod addon (the Lua port and tools)
+  cucusawdanny  https://github.com/cucusawdanny
+  Source:   https://github.com/cucusawdanny/gmod-q3npcs
+
+Quake, Quake III Arena and id are trademarks of their owners. This is an unofficial, free,
+non-commercial fan project, not affiliated with or endorsed by id Software, ZeniMax or Facepunch.

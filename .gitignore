@@ -6,6 +6,9 @@
 !README.txt
 !CREDITS.txt
 !addon.json
+# license and credits copies that travel inside the .gma (gmad takes no LICENSE file)
+!data_static/q3npc/license.txt
+!data_static/q3npc/credits.txt
 !lua/**/*.lua
 !tools/port_q3_assets.py
 !tools/port_q3_chat.py

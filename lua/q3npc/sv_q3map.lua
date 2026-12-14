@@ -1,8 +1,9 @@
 -- Quake III Arena NPCs for Garry's Mod
 -- Copyright (C) 2026 cucusawdanny - https://github.com/cucusawdanny/gmod-q3npcs
--- Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=3856006824
 -- Ported Quake III Arena code: Copyright (C) 1999-2005 id Software, Inc.
--- GNU GPL version 2 or later, NO WARRANTY. See LICENSE and CREDITS.txt.
+-- Modified: translated from Quake III Arena's C source and changed by cucusawdanny, Nov-Dec 2026.
+-- GNU GPL version 2 or later, NO WARRANTY. See LICENSE and CREDITS.txt
+-- (in the addon package: data_static/q3npc/license.txt and credits.txt).
 
 -- Quake III maps loaded by the map pack (addon "quake 3 map", global Q3MAP): its route data and spawn
 -- points for the bots. On hook "Q3MapLoaded"(world) the map pack provides:

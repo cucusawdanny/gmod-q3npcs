@@ -1,5 +1,5 @@
 {
-	"title": "Quake III Arena NPCs",
+	"title": "Quake 3 Full Pack",
 	"type": "npc",
 	"tags": ["fun", "realism"],
 	"ignore": [
@@ -10,7 +10,8 @@
 		"*.md",
 		"*.py",
 		"*.gma",
-		"*.txt",
+		"README.txt",
+		"CREDITS.txt",
 		"LICENSE",
 		"lua/autorun/q3npc_*test.lua",
 		"lua/autorun/q3npc_rgbaudit.lua",

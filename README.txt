@@ -6,9 +6,9 @@ https://github.com/id-Software/Quake-III-Arena
 Copyright (C) 1999-2005 id Software, Inc. Released under the GNU GPL v2 or later.
 
 Quake III Arena bots, weapons, items, jump pads, teleporters and Capture the Flag for Garry's Mod.
-The AI and game rules are a Lua port of that source code.
+The AI and game rules are a Lua port of that source code: cucusawdanny translated it from C to
+Lua and changed it to run in Garry's Mod, November-December 2026.
 
-Steam Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=3856006824
 Source:         https://github.com/cucusawdanny/gmod-q3npcs
 
 This repository holds code only. It contains no id Software game data: you build the models,

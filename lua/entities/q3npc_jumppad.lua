@@ -1,8 +1,9 @@
 -- Quake III Arena NPCs for Garry's Mod
 -- Copyright (C) 2026 cucusawdanny - https://github.com/cucusawdanny/gmod-q3npcs
--- Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=3856006824
 -- Ported Quake III Arena code: Copyright (C) 1999-2005 id Software, Inc.
--- GNU GPL version 2 or later, NO WARRANTY. See LICENSE and CREDITS.txt.
+-- Modified: translated from Quake III Arena's C source and changed by cucusawdanny, Nov-Dec 2026.
+-- GNU GPL version 2 or later, NO WARRANTY. See LICENSE and CREDITS.txt
+-- (in the addon package: data_static/q3npc/license.txt and credits.txt).
 
 -- Quake III jump pad: trigger_push aimed at a target_position (g_trigger.c AimAtTarget / trigger_push_touch).
 -- The target (q3npc_jumppad_target) is the apex of the arc; move it with the physgun to aim the pad.

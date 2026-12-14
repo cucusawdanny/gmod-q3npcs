@@ -1,8 +1,9 @@
 -- Quake III Arena NPCs for Garry's Mod
 -- Copyright (C) 2026 cucusawdanny - https://github.com/cucusawdanny/gmod-q3npcs
--- Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=3856006824
 -- Ported Quake III Arena code: Copyright (C) 1999-2005 id Software, Inc.
--- GNU GPL version 2 or later, NO WARRANTY. See LICENSE and CREDITS.txt.
+-- Modified: translated from Quake III Arena's C source and changed by cucusawdanny, Nov-Dec 2026.
+-- GNU GPL version 2 or later, NO WARRANTY. See LICENSE and CREDITS.txt
+-- (in the addon package: data_static/q3npc/license.txt and credits.txt).
 
 -- misc_teleporter_dest for a q3npc_teleporter: where you come out, facing the way it points. Spawned with
 -- the pad; move / turn it with the physgun. Only shown while the physgun or toolgun is aimed at it or
