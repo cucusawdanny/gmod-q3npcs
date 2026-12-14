@@ -3,7 +3,7 @@
 !*/
 !.gitignore
 !LICENSE
-!README.txt
+!README.md
 !CREDITS.txt
 !addon.json
 # license and credits copies that travel inside the .gma (gmad takes no LICENSE file)

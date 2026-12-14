@@ -10,7 +10,6 @@
 		"*.md",
 		"*.py",
 		"*.gma",
-		"README.txt",
 		"CREDITS.txt",
 		"LICENSE",
 		"lua/autorun/q3npc_*test.lua",
