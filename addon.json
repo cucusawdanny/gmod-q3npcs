@@ -1,0 +1,19 @@
+{
+	"title": "Quake III Arena NPCs",
+	"type": "npc",
+	"tags": ["fun", "realism"],
+	"ignore": [
+		"tools/*",
+		"workshop/*",
+		"*-out/*",
+		".*",
+		"*.md",
+		"*.py",
+		"*.gma",
+		"*.txt",
+		"LICENSE",
+		"lua/autorun/q3npc_*test.lua",
+		"lua/autorun/q3npc_rgbaudit.lua",
+		"lua/autorun/q3npc_trailer.lua"
+	]
+}

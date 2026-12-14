@@ -1,0 +1,19 @@
+# Only the addon's own code and its asset converters are tracked: everything is ignored unless listed.
+*
+!*/
+!.gitignore
+!LICENSE
+!README.txt
+!CREDITS.txt
+!addon.json
+!lua/**/*.lua
+!tools/port_q3_assets.py
+!tools/port_q3_chat.py
+!tools/make_extra_assets.py
+# generated from the game's data by the converters
+lua/q3npc/sh_assets.lua
+lua/q3npc/sh_q3chat.lua
+# local test and recording scripts
+lua/autorun/q3npc_*test.lua
+lua/autorun/q3npc_rgbaudit.lua
+lua/autorun/q3npc_trailer.lua
