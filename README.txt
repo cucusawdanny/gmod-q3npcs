@@ -1,8 +1,12 @@
 Quake III Arena NPCs for Garry's Mod
 ====================================
 
+Based on id Software's Quake III Arena source code:
+https://github.com/id-Software/Quake-III-Arena
+Copyright (C) 1999-2005 id Software, Inc. Released under the GNU GPL v2 or later.
+
 Quake III Arena bots, weapons, items, jump pads, teleporters and Capture the Flag for Garry's Mod.
-The AI and game rules are a Lua port of id Software's GPL source code.
+The AI and game rules are a Lua port of that source code.
 
 Steam Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=3856006824
 Source:         https://github.com/cucusawdanny/gmod-q3npcs
@@ -42,3 +46,6 @@ License
   GNU General Public License version 2 or later; see LICENSE. Credits: CREDITS.txt.
   Copyright (C) 2026 cucusawdanny; ported portions Copyright (C) 1999-2005 id Software, Inc.
   This program comes with ABSOLUTELY NO WARRANTY.
+
+Quake, Quake III Arena and id are trademarks of their owners. This is an unofficial, free,
+non-commercial fan project, not affiliated with or endorsed by id Software or ZeniMax.
